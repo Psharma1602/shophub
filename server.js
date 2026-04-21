@@ -13,8 +13,8 @@ app.use(express.json())
 app.use(express.static("."))
 
 const razorpay = new Razorpay({
-  key_id: process.env.RAZORPAY_KEY_ID || "rzp_test_PRIKaQqIUJvd6b", // key id
-  key_secret: process.env.RAZORPAY_KEY_SECRET || "nZJcmQzqd3VRm0R3zWDnaHXz",//secret id
+  key_id: process.env.RAZORPAY_KEY_ID || "", // key id
+  key_secret: process.env.RAZORPAY_KEY_SECRET || "",//secret id
 });
 
 // MongoDB connection

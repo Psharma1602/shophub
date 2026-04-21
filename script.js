@@ -211,7 +211,7 @@ async function payWithRazorpay(totalAmount) {
 
     const data = await res.json()
     const options = {
-      key: "rzp_test_PRIKaQqIUJvd6b", // replace with your Razorpay key_id
+      key: "", // replace with your Razorpay key_id
       amount: data.order.amount,
       currency: data.order.currency,
       name: "ShopHub",

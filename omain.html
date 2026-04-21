@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopHub - Online Grocery Shopping</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Added alert container for notifications -->
+    <div id="alert-container" class="alert-container"></div>
+    
+    <header class="header">
+        <div class="container">
+            <!-- Changed name from FreshMart to ShopHub -->
+            <h1 class="logo"> ShopHub</h1>
+            <div class="cart-info">
+                <span id="cart-count">0</span> items - <span id="cart-total">0.00</span>
+                <button id="cart-btn" class="cart-btn">View Cart</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <!-- Delivery Info Section -->
+            <div class="delivery-info" id="delivery-info" style="display: none;">
+                <div class="delivery-card">
+                    <h3>🚚 Delivery Information</h3>
+                    <p><strong>Delivery Partner:</strong> <span id="delivery-partner"></span></p>
+                    <p><strong>Estimated Delivery:</strong> <span id="delivery-time"></span> minutes</p>
+                    <div class="timer-container">
+                        <div class="timer-bar">
+                            <div class="timer-progress" id="timer-progress"></div>
+                        </div>
+                        <p class="timer-text">Time remaining: <span id="countdown-timer"></span></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Products Section -->
+            <section class="products-section">
+                <h2>Fresh Groceries</h2>
+                <div class="products-grid" id="products-grid">
+                    <!-- Products will be loaded here by JavaScript -->
+                </div>
+            </section>
+
+            <!-- Cart Modal -->
+            <div class="modal" id="cart-modal">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h3>Shopping Cart</h3>
+                        <button class="close-btn" id="close-cart">&times;</button>
+                    </div>
+                    <div class="modal-body">
+                        <div id="cart-items"></div>
+                        <div class="cart-total">
+                            <strong>Total: Rs.<span id="modal-total">0.00</span></strong>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button id="checkout-btn" class="checkout-btn">Place Order</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Order Confirmation Modal -->
+            <div class="modal" id="order-modal">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h3>✅ Order Confirmed!</h3>
+                        <button class="close-btn" id="close-order">&times;</button>
+                    </div>
+                    <div class="modal-body">
+                        <p>Your order has been placed successfully!</p>
+                        <p><strong>Order ID:</strong> <span id="order-id"></span></p>
+                        <p><strong>Delivery Partner:</strong> <span id="order-partner"></span></p>
+                        <p><strong>Estimated Delivery:</strong> <span id="order-time"></span> minutes</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
